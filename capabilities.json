@@ -1,0 +1,118 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "瀑布图组成部分",
+      "name": "waterfallMeasures",
+      "kind": "Measure"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "conditions": [ { "waterfallMeasures": { "min": 1 } } ],
+      "categorical": {
+        "values": {
+          "select": [ { "bind": { "to": "waterfallMeasures" } } ]
+        }
+      }
+    }
+  ],
+  "objects": {
+    "xAxis": {
+      "displayName": "X 轴",
+      "properties": {
+        "show": { "displayName": "显示", "type": { "bool": true } },
+        "color": { "displayName": "颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "fontSize": { "displayName": "字体大小", "type": { "numeric": true } },
+        "fontFamily": { "displayName": "字体系列", "type": { "formatting": { "fontFamily": true } } },
+        "labelAngle": {
+          "displayName": "标签角度",
+          "type": {
+            "enumeration": [
+              { "displayName": "水平 (0°)", "value": "0" },
+              { "displayName": "倾斜 (-45°)", "value": "-45" },
+              { "displayName": "垂直 (-90°)", "value": "-90" }
+            ]
+          }
+        },
+        "bold": { "displayName": "加粗", "type": { "bool": true } },
+        "italic": { "displayName": "斜体", "type": { "bool": true } },
+        "underline": { "displayName": "下划线", "type": { "bool": true } },
+        "maxHeight": { "displayName": "底部最大高度 (%)", "type": { "numeric": true } },
+        "showTitle": { "displayName": "显示标题", "type": { "bool": true } },
+        "titleText": { "displayName": "标题文本", "type": { "text": true } },
+        "titleColor": { "displayName": "标题颜色", "type": { "fill": { "solid": { "color": true } } } }
+      }
+    },
+    "yAxis": {
+      "displayName": "Y 轴",
+      "properties": {
+        "show": { "displayName": "显示", "type": { "bool": true } },
+        "start": { "displayName": "最小值 (Start)", "type": { "numeric": true } },
+        "end": { "displayName": "最大值 (End)", "type": { "numeric": true } },
+        "color": { "displayName": "颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "fontSize": { "displayName": "字体大小", "type": { "numeric": true } },
+        "fontFamily": { "displayName": "字体系列", "type": { "formatting": { "fontFamily": true } } },
+        "showTitle": { "displayName": "显示标题", "type": { "bool": true } },
+        "titleText": { "displayName": "标题文本", "type": { "text": true } },
+        "titleColor": { "displayName": "标题颜色", "type": { "fill": { "solid": { "color": true } } } }
+      }
+    },
+    "columnSettings": {
+      "displayName": "列设置",
+      "properties": {
+        "padding": { "displayName": "间距 (%)", "type": { "numeric": true } },
+        "startColor": { "displayName": "起点颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "increaseColor": { "displayName": "增加颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "decreaseColor": { "displayName": "减少颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "totalColor": { "displayName": "终点颜色", "type": { "fill": { "solid": { "color": true } } } }
+      }
+    },
+    "dataLabels": {
+      "displayName": "数据标签",
+      "properties": {
+        "show": { "displayName": "显示", "type": { "bool": true } },
+        "color": { "displayName": "颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "displayUnits": { "displayName": "显示单位", "type": { "formatting": { "labelDisplayUnits": true } } },
+        "precision": { "displayName": "小数位数", "type": { "numeric": true } },
+        "thousandsSeparator": { "displayName": "千分位分隔符", "type": { "bool": true } }, 
+        "fontSize": { "displayName": "字体大小", "type": { "numeric": true } },
+        "position": {
+          "displayName": "位置",
+          "type": {
+            "enumeration": [
+              { "displayName": "自动 (Auto)", "value": "auto" },
+              { "displayName": "内部 (Inside)", "value": "inside" },
+              { "displayName": "外部 (Outside)", "value": "outside" }
+            ]
+          }
+        }
+      }
+    },
+    "connectorArrow": {
+      "displayName": "增长分析箭头",
+      "properties": {
+        "show": { "displayName": "显示", "type": { "bool": true } },
+        "bridgeHeight": { "displayName": "桥梁高度 (px)", "description": "箭头距离柱子顶部的距离", "type": { "numeric": true } },
+        "lineColor": { "displayName": "线条颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "lineStrokeWidth": { "displayName": "线条粗细", "type": { "numeric": true } },
+        "labelContent": {
+          "displayName": "标签内容",
+          "type": {
+            "enumeration": [
+              { "displayName": "仅数值 (Value)", "value": "value" },
+              { "displayName": "仅比率 (%)", "value": "rate" },
+              { "displayName": "数值与比率 (Both)", "value": "both" }
+            ]
+          }
+        },
+        "fontColor": { "displayName": "文字颜色", "type": { "fill": { "solid": { "color": true } } } },
+        "fontSize": { "displayName": "字体大小", "type": { "numeric": true } },
+        "fontFamily": { "displayName": "字体系列", "type": { "formatting": { "fontFamily": true } } },
+        "bold": { "displayName": "加粗", "type": { "bool": true } }
+      }
+    }
+  },
+  "privileges": [],
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true
+}

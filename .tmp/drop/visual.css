@@ -1,0 +1,12 @@
+.visual-host .x-axis path,
+.visual-host .x-axis line,
+.visual-host .y-axis path,
+.visual-host .y-axis line {
+  stroke: #ccc;
+}
+.visual-host .x-axis text,
+.visual-host .y-axis text {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 11px;
+}
+

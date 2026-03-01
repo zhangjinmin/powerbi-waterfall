@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.5",
+		"author": {"name":"JM@IN","email":"damocles@sina.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/pVMWaterfall898E185B0BD44C0AA4CF5E99062AA7B0.pbiviz.json"
+			}
+		],
+		"visual": {"name":"pVMWaterfall","displayName":"Waterfall Chart","guid":"pVMWaterfall898E185B0BD44C0AA4CF5E99062AA7B0","visualClassName":"Visual","version":"1.0.0.5","description":"A custom waterfall chart for PVM analysis.","supportUrl":"https://github.com/","gitHubUrl":"https://github.com/"},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
